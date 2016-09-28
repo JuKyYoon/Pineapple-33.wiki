@@ -10,11 +10,6 @@
  * [김원배](https://waristo.github.io/)  
  * [이효원](https://Recorder08.github.io/)
 
-# 팀원 소개
- * 
- *
- *
-
 # 언어
  * Java
  * (Swift3)
